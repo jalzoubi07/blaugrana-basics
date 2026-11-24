@@ -142,3 +142,54 @@ footer {
   h1 { font-size: 1.8rem; }
   .hero { height: 140px; }
 }
+
+/* Active page in the nav */
+nav a[aria-current="page"] { background-color: var(--secondary); }
+
+/* History timeline */
+.timeline {
+  margin: 1rem 0;
+  padding-left: 0;
+  list-style: none;
+  border-left: 4px solid var(--accent);
+}
+.timeline li {
+  margin: 0 0 1rem 1.25rem;
+  padding-left: 0.25rem;
+}
+.timeline strong { color: var(--accent); }
+
+/* Expandable questions */
+details {
+  margin: 0.75rem 0;
+  background-color: var(--primary);
+  border: 2px solid var(--accent);
+  border-radius: 8px;
+}
+summary {
+  padding: 0.75rem 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+summary:focus { outline: 3px solid var(--accent); }
+details p { margin: 0; padding: 0 1rem 1rem; }
+
+/* Schedule table */
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--primary);
+}
+caption {
+  padding: 0.5rem 0;
+  text-align: left;
+  font-weight: bold;
+  color: var(--accent);
+}
+th, td {
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  border: 1px solid var(--accent);
+}
+thead th { background-color: var(--secondary); }
